@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Portfolio of a Creative Instructional Designer. Specializing in eLearning, Curriculum Design, and Educational Technology.">
+    <title>Instructional Designer Portfolio</title>
+    <link rel="stylesheet" href="styles.css?v=34">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap"
+        rel="stylesheet">
+    <!-- Lucide Icons (Script version for vanilla JS) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo">
+            <img src="images/profile.jpg" alt="Priteshkumar Bhimani" class="logo-img">
+        </a>
+        <div class="nav-links">
+            <a href="#hero">Home</a>
+            <a href="#about">About</a>
+            <a href="#portfolio">Projects</a>
+            <a href="#tools">Tools</a>
+            <a href="#experience">Experience</a>
+            <a href="#education">Education</a>
+            <a href="#certifications">Certifications</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <button class="mobile-menu-btn" aria-label="Toggle Menu">
+            <i data-lucide="menu"></i>
+        </button>
+    </nav>
+
+    <header id="hero" class="hero-section">
+        <div class="hero-content">
+            <h1 class="fade-in-up">From Classroom to <br>Digital — Designing Learning That <span
+                    class="highlight">Performs</span></h1>
+            <p class="subtitle fade-in-up delay-1">Blending academic teaching experience with modern instructional
+                design practices.</p>
+            <div class="typing-container fade-in-up delay-1">
+                I am <span id="typed-text"></span><span class="cursor">|</span>
+            </div>
+            <p class="summary-text fade-in-up delay-2">Instructional Designer and Technical Educator with academic
+                experience as an Assistant Professor in Computer Engineering and Information Technology, specializing in
+                designing technology-enabled learning experiences within the EdTech ecosystem.</p>
+            <div class="cta-group fade-in-up delay-2">
+                <a href="#portfolio" class="btn primary"><i data-lucide="layout" style="width: 18px;"></i> View My
+                    Projects</a>
+                <a href="#contact" class="btn secondary"><i data-lucide="send" style="width: 18px;"></i> Get in
+                    Touch</a>
+                <a href="resume.html" target="_blank" class="btn secondary resume-btn"><i data-lucide="file-text"
+                        style="width: 18px;"></i> View Resume</a>
+            </div>
+        </div>
+        <div class="hero-visual fade-in delay-3">
+            <!-- Abstract decorative element -->
+            <div class="blob blob-1"></div>
+            <div class="blob blob-2"></div>
+        </div>
+    </header>
+
+    <section id="about" class="section about-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>About Me</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="about-layout">
+                <div class="about-sidebar">
+                    <div class="profile-wrapper">
+                        <img src="images/profile.jpg" alt="Priteshkumar Bhimani" class="profile-pic">
+                        <div class="floating-badge">
+                            <i data-lucide="zap"></i>
+                            <span>ID Specialist</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-main">
+                    <div class="about-intro">
+                        <p class="lead-text">I bridge the gap between academic rigor and digital innovation.</p>
+                        <p>With a background as an <strong>Assistant Professor</strong> in Computer Engineering and a
+                            passion for <strong>Instructional Design</strong>, I create learning ecosystems that are not
+                            just informative, but transformative.</p>
+                    </div>
+
+                    <div class="focus-grid">
+                        <div class="focus-card">
+                            <div class="focus-icon"><i data-lucide="layout"></i></div>
+                            <h3>Design</h3>
+                            <p>ADDIE, SAM, & Storyboarding</p>
+                        </div>
+                        <div class="focus-card active">
+                            <div class="focus-icon"><i data-lucide="code"></i></div>
+                            <h3>Develop</h3>
+                            <p>Articulate Rise & Technical ILT</p>
+                        </div>
+                        <div class="focus-card">
+                            <div class="focus-icon"><i data-lucide="graduation-cap"></i></div>
+                            <h3>Educate</h3>
+                            <p>Academic & SME Facilitation</p>
+                        </div>
+                    </div>
+
+                    <div class="about-footer-stats">
+                        <div class="mini-stat">
+                            <span class="stat-number">5+</span>
+                            <span class="stat-label">Years of Expertise</span>
+                        </div>
+                        <div class="mini-stat">
+                            <span class="stat-number">2+</span>
+                            <span class="stat-label">Subject Domains</span>
+                        </div>
+                        <div class="mini-stat">
+                            <span class="stat-number">1k+</span>
+                            <span class="stat-label">Learners Reached</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </section>
+
+    <section id="portfolio" class="section portfolio-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Featured Projects</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="portfolio-grid">
+                <!-- Project 1 -->
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="images/dsa-project.png" alt="Data Structure & Algorithms Course Cover"
+                            class="project-img-content">
+                    </div>
+                    <div class="project-content">
+                        <h3>Data Structure & Algorithms</h3>
+                        <p class="project-type">Articulate Rise 360</p>
+                        <p>An interactive comprehensive guide to mastering Data Structures and Algorithms.</p>
+                        <a href="https://pritesh1992.github.io/Data-structure-and-algorithm-using-Articulate/"
+                            target="_blank" class="btn-text">Launch Course <i data-lucide="external-link"></i></a>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="images/sql-project.png" alt="SQL Fundamentals Course" class="project-img-content">
+                    </div>
+                    <div class="project-content">
+                        <h3>Basic SQL Fundamentals</h3>
+                        <p class="project-type">Articulate Rise 360</p>
+                        <p>A step-by-step interactive lesson series covering SQL basics and database queries.</p>
+                        <a href="https://pritesh1992.github.io/Articulate-Basic-SQL-/#/lessons/cmkpo7uwj002q357hyvpu1x54"
+                            target="_blank" class="btn-text">Launch Course <i data-lucide="external-link"></i></a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="tools" class="section tools-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Tools & Technologies</h2>
+                <div class="underline"></div>
+            </div>
+            <p class="section-intro">I leverage a blend of instructional design platforms, data analysis tools, and
+                technical training technologies to design and deliver impactful learning experiences across academic and
+                corporate environments.</p>
+
+            <div class="tools-grid">
+                <!-- Instructional Design -->
+                <div class="tool-card">
+                    <div class="tool-icon"><i data-lucide="pen-tool"></i></div>
+                    <h3>Instructional Design & eLearning</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Articulate Storyline 360</span>
+                        <span class="skill-tag">Articulate Rise 360</span>
+                        <span class="skill-tag">Microsoft PowerPoint</span>
+                        <span class="skill-tag">Canva</span>
+                        <span class="skill-tag">Figma</span>
+                    </div>
+                </div>
+
+                <!-- LMS -->
+                <div class="tool-card">
+                    <div class="tool-icon"><i data-lucide="monitor"></i></div>
+                    <h3>LMS & Analytics</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">D2L Brightspace</span>
+                        <span class="skill-tag">Moodle LMS</span>
+                        <span class="skill-tag">Canvas LMS</span>
+                        <span class="skill-tag">SCORM & xAPI</span>
+                        <span class="skill-tag">Learner Analytics</span>
+                    </div>
+                </div>
+
+                <!-- Data Analysis -->
+                <div class="tool-card">
+                    <div class="tool-icon"><i data-lucide="bar-chart-2"></i></div>
+                    <h3>Data Analysis & Visualization</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">MS Excel (Advanced)</span>
+                        <span class="skill-tag">SQL</span>
+                        <span class="skill-tag">Power BI</span>
+                        <span class="skill-tag">Tableau</span>
+                        <span class="skill-tag">Data Cleaning</span>
+                    </div>
+                </div>
+
+                <!-- Programming -->
+                <div class="tool-card">
+                    <div class="tool-icon"><i data-lucide="code"></i></div>
+                    <h3>Programming & Technical</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Python (Pandas)</span>
+                        <span class="skill-tag">C / C++</span>
+                        <span class="skill-tag">Java</span>
+                        <span class="skill-tag">HTML & CSS</span>
+                        <span class="skill-tag">JavaScript</span>
+                    </div>
+                </div>
+
+                <!-- Databases -->
+                <div class="tool-card">
+                    <div class="tool-icon"><i data-lucide="database"></i></div>
+                    <h3>Database Management</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Relational Design</span>
+                        <span class="skill-tag">MySQL</span>
+                        <span class="skill-tag">Oracle</span>
+                        <span class="skill-tag">ER Diagramming</span>
+                        <span class="skill-tag">Query Optimization</span>
+                    </div>
+                </div>
+
+                <!-- IT Systems -->
+                <div class="tool-card">
+                    <div class="tool-icon"><i data-lucide="server"></i></div>
+                    <h3>IT & Systems Training</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Hardware & OS</span>
+                        <span class="skill-tag">Networking</span>
+                        <span class="skill-tag">IT Troubleshooting</span>
+                        <span class="skill-tag">System Security</span>
+                        <span class="skill-tag">AWS / Azure</span>
+                    </div>
+                </div>
+
+                <!-- Virtual Training -->
+                <div class="tool-card">
+                    <div class="tool-icon"><i data-lucide="video"></i></div>
+                    <h3>Virtual Training & Collaboration</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Microsoft Teams</span>
+                        <span class="skill-tag">Zoom / Meet</span>
+                        <span class="skill-tag">Cisco Webex</span>
+                        <span class="skill-tag">Miro</span>
+                        <span class="skill-tag">Digital Whiteboarding</span>
+                    </div>
+                </div>
+
+                <!-- Academic -->
+                <div class="tool-card">
+                    <div class="tool-icon"><i data-lucide="book-open"></i></div>
+                    <h3>Academic & Curriculum</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">OBE Framework</span>
+                        <span class="skill-tag">Curriculum Design</span>
+                        <span class="skill-tag">Bloom’s Taxonomy</span>
+                        <span class="skill-tag">Assessment Dev</span>
+                        <span class="skill-tag">Strategy Planning</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Professional Experience</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="experience-timeline">
+                <!-- Current Job -->
+                <div class="timeline-card">
+                    <div class="timeline-header">
+                        <div class="role-info">
+                            <h3>Instructional Designer</h3>
+                            <p class="company">Perfigent Infotech pvt ltd <span class="location">| Surat, Gujarat</span>
+                            </p>
+                        </div>
+                        <div class="date-badge">Jan 2026 – Present</div>
+                    </div>
+                    <div class="timeline-body">
+                        <p class="role-summary">Spearheading end-to-end instructional design initiatives, transforming
+                            complex technical subjects into engaging digital learning experiences.</p>
+                        <ul class="role-details">
+                            <li>Apply systematic instructional design models like <strong>ADDIE</strong> and
+                                <strong>SAM</strong> to ensure structural integrity and learning effectiveness.</li>
+                            <li>Develop interactive and responsive eLearning modules using <strong>Adobe
+                                    Captivate</strong>, <strong>Articulate Rise 360</strong>, and
+                                <strong>Storyline</strong>.</li>
+                            <li>Lead <strong>Curriculum Development</strong> and <strong>Course Development</strong>
+                                projects in close collaboration with <strong>Subject Matter Experts (SMEs)</strong>.
+                            </li>
+                            <li>Integrate adult learning principles and scenario-based learning to enhance knowledge
+                                retention and performance.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Job 1 -->
+                <div class="timeline-card">
+                    <div class="timeline-header">
+                        <div class="role-info">
+                            <h3>Technical Instructor & Instructional Designer</h3>
+                            <p class="company">Npower Canada <span class="location">| Canada</span></p>
+                        </div>
+                        <div class="date-badge">Aug 2021 – Dec 2025</div>
+                    </div>
+                    <div class="timeline-body">
+                        <p class="role-summary">Designed end-to-end eLearning and instructor-led training for Data
+                            Analysis and IT foundational programs.</p>
+                        <ul class="role-details">
+                            <li>Developed storyboards, learning objectives, and course structures using
+                                <strong>ADDIE</strong> and adult learning principles.
+                            </li>
+                            <li>Created interactive modules in <strong>Articulate Storyline</strong> and <strong>Rise
+                                    360</strong> covering Data fundamentals, Excel, SQL, and IT concepts.</li>
+                            <li>Facilitated instructor-led (ILT) and virtual (VILT) technical sessions for diverse
+                                learner cohorts.</li>
+                            <li>Translated complex data concepts into learner-friendly, scenario-based learning
+                                experiences with hands-on labs.</li>
+                            <li>Designed formative and summative assessments and collaborated with SMEs to align
+                                training with workforce requirements.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Job 2 -->
+                <div class="timeline-card">
+                    <div class="timeline-header">
+                        <div class="role-info">
+                            <h3>Assistant Professor (PT)</h3>
+                            <p class="company">Georgian College <span class="location">| Canada</span></p>
+                        </div>
+                        <div class="date-badge">Aug 2022 – Jan 2024</div>
+                    </div>
+                    <div class="timeline-body">
+                        <ul class="role-details">
+                            <li>Developed and implemented structured assessment frameworks to monitor student
+                                performance and learning effectiveness.</li>
+                            <li>Taught core subjects including Networking, Programming, and Databases.</li>
+                            <li>Organized and participated in workshops and seminars for institutional and student
+                                development.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Job 3 -->
+                <div class="timeline-card">
+                    <div class="timeline-header">
+                        <div class="role-info">
+                            <h3>Assistant Professor & In-charge HOD</h3>
+                            <p class="company">Diwaliba Polytechnic <span class="location">| India</span></p>
+                        </div>
+                        <div class="date-badge">July 2016 – Nov 2019</div>
+                    </div>
+                    <div class="timeline-body">
+                        <ul class="role-details">
+                            <li>Served as <strong>In-charge Head of Department</strong>, playing a key role in
+                                strengthening departmental operations.</li>
+                            <li>Led the establishment of a new Information Technology department and contributed to
+                                curriculum development.</li>
+                            <li>Taught core subjects including Networking, Programming, and Databases.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Education</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="education-timeline">
+                <!-- Item 1 -->
+                <div class="timeline-item">
+                    <div class="col-year">
+                        <span class="year-badge">2020 – 2021</span>
+                    </div>
+                    <div class="col-content">
+                        <h3>Mobile Solution Development</h3>
+                        <p class="degree">Post Graduate Diploma (Co-op)</p>
+                        <p class="school"><i data-lucide="map-pin"></i> Conestoga College, Waterloo, ON, Canada</p>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="timeline-item">
+                    <div class="col-year">
+                        <span class="year-badge">2014 – 2016</span>
+                    </div>
+                    <div class="col-content">
+                        <h3>Master of Technology</h3>
+                        <p class="degree">Computer Engineering</p>
+                        <p class="school"><i data-lucide="map-pin"></i> Uka Tarsadia University, Gujarat, India</p>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="timeline-item">
+                    <div class="col-year">
+                        <span class="year-badge">2009 – 2013</span>
+                    </div>
+                    <div class="col-content">
+                        <h3>Bachelor of Engineering</h3>
+                        <p class="degree">Computer Engineering</p>
+                        <p class="school"><i data-lucide="map-pin"></i> Gujarat Technological University, Gujarat, India
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="certifications" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Certifications</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="cert-grid">
+                <div class="cert-card">
+                    <div class="cert-icon"><i data-lucide="award"></i></div>
+                    <div class="cert-content">
+                        <h3>Instructional Design Foundations and Applications</h3>
+                        <p>University of Illinois Urbana-Champaign</p>
+                    </div>
+                </div>
+                <a href="https://www.coursera.org/account/accomplishments/professional-cert/PBJPRBNWQZXF?utm_source=ln&utm_medium=certificate&utm_content=cert_image&utm_campaign=sharing_cta&utm_product=prof"
+                    target="_blank" class="cert-card">
+                    <div class="cert-icon"><i data-lucide="award"></i></div>
+                    <div class="cert-content">
+                        <h3>IBM Data Analyst Professional Certificate</h3>
+                        <p>IBM <i data-lucide="external-link"
+                                style="width: 14px; margin-left: 5px; display: inline-block; vertical-align: middle;"></i>
+                        </p>
+                    </div>
+                </a>
+                <a href="https://www.coursera.org/account/accomplishments/professional-cert/GNQXR8YS77DD?utm_source=ln&utm_medium=certificate&utm_content=cert_image&utm_campaign=sharing_cta&utm_product=prof"
+                    target="_blank" class="cert-card">
+                    <div class="cert-icon"><i data-lucide="shield"></i></div>
+                    <div class="cert-content">
+                        <h3>Google IT Support Professional Certificate</h3>
+                        <p>Google <i data-lucide="external-link"
+                                style="width: 14px; margin-left: 5px; display: inline-block; vertical-align: middle;"></i>
+                        </p>
+                    </div>
+                </a>
+                <a href="https://www.coursera.org/account/accomplishments/professional-cert/PAE462PRGAPX?utm_source=ln&utm_medium=certificate&utm_content=cert_image&utm_campaign=sharing_cta&utm_product=prof"
+                    target="_blank" class="cert-card">
+                    <div class="cert-icon"><i data-lucide="check-circle"></i></div>
+                    <div class="cert-content">
+                        <h3>Google Project Management Professional Certificate</h3>
+                        <p>Google <i data-lucide="external-link"
+                                style="width: 14px; margin-left: 5px; display: inline-block; vertical-align: middle;"></i>
+                        </p>
+                    </div>
+                </a>
+                <a href="https://www.credly.com/badges/1cae2ba6-fe7d-4ea1-a246-2087a3229fd5/linked_in" target="_blank"
+                    class="cert-card">
+                    <div class="cert-icon"><i data-lucide="cloud"></i></div>
+                    <div class="cert-content">
+                        <h3>Azure Fundamentals (AZ-900)</h3>
+                        <p>Microsoft <i data-lucide="external-link"
+                                style="width: 14px; margin-left: 5px; display: inline-block; vertical-align: middle;"></i>
+                        </p>
+                    </div>
+                </a>
+                <a href="https://www.credly.com/badges/1f97048d-06a1-4db6-9d80-93954cce29ab/linked_in?t=rh1kuv"
+                    target="_blank" class="cert-card">
+                    <div class="cert-icon"><i data-lucide="brain-circuit"></i></div>
+                    <div class="cert-content">
+                        <h3>Azure Artificial Intelligence (AI-900)</h3>
+                        <p>Microsoft <i data-lucide="external-link"
+                                style="width: 14px; margin-left: 5px; display: inline-block; vertical-align: middle;"></i>
+                        </p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <div class="contact-box">
+                <div class="active-status">
+                    <span class="pulse-dot"></span>
+                    Available for New Opportunities
+                </div>
+                <h2>Let's Collaborate</h2>
+                <p>Have a project in mind or want to discuss learning strategies? Reach out!</p>
+                <div class="contact-methods">
+                    <a href="mailto:pritesh.bhimani1992@gmail.com" class="contact-item">
+                        <i data-lucide="mail"></i> pritesh.bhimani1992@gmail.com
+                    </a>
+                    <a href="https://www.linkedin.com/in/bpriteshkumar/" target="_blank" class="contact-item">
+                        <i data-lucide="linkedin"></i> LinkedIn
+                    </a>
+                </div>
+                <form class="contact-form" action="https://formsubmit.co/pritesh.bhimani1992@gmail.com" method="POST">
+                    <input type="text" name="name" placeholder="Name" required>
+                    <input type="email" name="email" placeholder="Email" required>
+                    <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+
+                    <!-- FormSubmit Configuration -->
+                    <input type="hidden" name="_captcha" value="false">
+                    <!-- Optional, usually just auto-redirects or back -->
+
+                    <button type="submit" class="btn primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-socials">
+                <a href="https://www.linkedin.com/in/bpriteshkumar/" target="_blank" aria-label="LinkedIn"><i
+                        data-lucide="linkedin"></i></a>
+                <a href="https://github.com/Pritesh1992" target="_blank" aria-label="GitHub"><i
+                        data-lucide="github"></i></a>
+                <a href="mailto:pritesh.bhimani1992@gmail.com" aria-label="Email"><i data-lucide="mail"></i></a>
+            </div>
+            <p>&copy; 2026 Instructional Designer Portfolio. Designed with excellence.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
